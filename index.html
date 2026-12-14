@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="A technical portfolio showcasing software development, network simulation, and scientific computing projects.">
+
+    <meta name="theme-color" content="#0b0f17">
+
+    <title>Technical Portfolio</title>
+
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+
+    <script src="/js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="/" class="site-logo" aria-label="Home">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" width="26" height="26">
+                        <path d="M16 32 32 16 48 32 32 48Z" fill="none" stroke="currentColor" stroke-width="5"
+                            stroke-linejoin="round" />
+                        <circle cx="32" cy="32" r="5" fill="currentColor" />
+                    </svg>
+                </span>
+
+                <span>Vikramjit Singh Cheema<span class="accent">.</span></span>
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="main-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" id="main-navigation">
+                <a href="/" class="nav-link active">Home</a>
+                <a href="/projects/" class="nav-link">Projects</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1>
+                        Exploring ideas through <span class="accent">technology.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        A collection of technical projects exploring software development, network simulation,
+                        scientific computing, and interactive systems.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="/projects/" class="button button-primary">
+                            Explore projects <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-header">
+                        <div class="window-controls">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <span class="visual-label">PROJECT OVERVIEW</span>
+                    </div>
+
+                    <div class="visual-content">
+                        <div class="visual-project">
+                            <span class="visual-number">01</span>
+                            <div>
+                                <strong>Honours Project</strong>
+                                <span>Interactive learning</span>
+                            </div>
+                            <span class="status-dot completed"></span>
+                        </div>
+
+                        <div class="visual-project">
+                            <span class="visual-number">02</span>
+                            <div>
+                                <strong>Network Simulator</strong>
+                                <span>C++ Simulation</span>
+                            </div>
+                            <span class="status-dot development"></span>
+                        </div>
+
+                        <div class="visual-project">
+                            <span class="visual-number">03</span>
+                            <div>
+                                <strong>RDKit-X</strong>
+                                <span>Cheminformatics</span>
+                            </div>
+                            <span class="status-dot development"></span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">SELECTED WORK</span>
+                        <h2>Featured projects</h2>
+                    </div>
+
+                    <a href="/projects/" class="text-link">
+                        View all projects ↗
+                    </a>
+                </div>
+
+                <div class="project-grid">
+                    <a href="/projects/chemistry-game/" class="project-card">
+                        <div class="project-card-top">
+                            <span class="project-category">RESEARCH & GAME DEVELOPMENT</span>
+                            <span class="project-status status-complete">Completed</span>
+                        </div>
+
+                        <h3>Honours Project</h3>
+
+                        <p>
+                            An interactive educational game exploring chemistry concepts through gameplay and visual
+                            learning.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Godot</span>
+                            <span>GDScript</span>
+                            <span>Gdshader</span>
+                        </div>
+
+                        <span class="project-link">
+                            Explore project <span aria-hidden="true">↗</span>
+                        </span>
+                    </a>
+
+                    <a href="/projects/network-simulator/" class="project-card">
+                        <div class="project-card-top">
+                            <span class="project-category">SYSTEM SIMULATION</span>
+                            <span class="project-status status-progress">In Progress</span>
+                        </div>
+
+                        <h3>Network Simulator</h3>
+
+                        <p>
+                            A network simulation application modelling virtual devices, connections, and packet
+                            processing through a discrete simulation system.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>C++</span>
+                            <span>Networking</span>
+                            <span>Simulation</span>
+                        </div>
+
+                        <span class="project-link">
+                            Explore project <span aria-hidden="true">↗</span>
+                        </span>
+                    </a>
+
+                    <a href="/projects/rdkit-x/" class="project-card">
+                        <div class="project-card-top">
+                            <span class="project-category">SCIENTIFIC COMPUTING</span>
+                            <span class="project-status status-progress">In Progress</span>
+                        </div>
+
+                        <h3>RDKit-X</h3>
+
+                        <p>
+                            An architectural extension concept for RDKit, exploring extensible chemical models, external
+                            datasets, and extended molecular representations.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>C++</span>
+                            <span>RDKit</span>
+                            <span>Chemistry</span>
+                        </div>
+
+                        <span class="project-link">
+                            Explore project <span aria-hidden="true">↗</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="container about-container">
+                <div class="about-heading">
+                    <span class="eyebrow">AREAS OF INTEREST</span>
+                    <h2>Building across disciplines.</h2>
+                </div>
+
+                <div class="about-content">
+                    <p>
+                        These projects explore the intersection of software engineering, computer systems, and
+                        scientific applications.
+                    </p>
+
+                    <div class="interest-list">
+                        <div class="interest-item">
+                            <span>01</span>
+                            <strong>Networking & Systems</strong>
+                        </div>
+
+                        <div class="interest-item">
+                            <span>02</span>
+                            <strong>Software Development</strong>
+                        </div>
+
+                        <div class="interest-item">
+                            <span>03</span>
+                            <strong>Scientific Computing</strong>
+                        </div>
+
+                        <div class="interest-item">
+                            <span>04</span>
+                            <strong>Interactive Applications</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <span>Technical Portfolio</span>
+
+            <span>
+                Built with HTML, CSS & JavaScript.
+            </span>
+        </div>
+    </footer>
+
+</body>
+
+</html>

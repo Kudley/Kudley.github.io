@@ -1,0 +1,253 @@
+
+/* ========================================
+   1. DESIGN TOKENS
+======================================== */
+
+:root {
+    color-scheme: dark;
+
+    /* Backgrounds */
+    --bg-primary: #0b0f17;
+    --bg-secondary: #101722;
+    --bg-tertiary: #172231;
+    --bg-card: #111b29;
+
+    /* Borders */
+    --border: #253346;
+    --border-hover: #3b506b;
+
+    /* Text */
+    --text-primary: #edf2f8;
+    --text-secondary: #a1afc1;
+    --text-muted: #718096;
+
+    /* Accent */
+    --accent: #60a5fa;
+    --accent-hover: #93c5fd;
+    --accent-strong: #3b82f6;
+    --accent-background: rgba(59, 130, 246, 0.12);
+
+    /* Status */
+    --success: #4ade80;
+    --warning: #fbbf24;
+
+    /* Typography */
+    --font-main: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+    /* Layout */
+    --container-width: 1120px;
+    --header-height: 76px;
+
+    /* Borders */
+    --radius-small: 6px;
+    --radius-medium: 12px;
+    --radius-large: 18px;
+
+    /* Animation */
+    --transition: 180ms ease;
+}
+
+
+/* ========================================
+   2. RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-height) + 24px);
+}
+
+body {
+    min-height: 100vh;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-main);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* ========================================
+   3. GLOBAL LAYOUT
+======================================== */
+
+.container {
+    width: min(
+        calc(100% - 48px),
+        var(--container-width)
+    );
+
+    margin-inline: auto;
+}
+
+.section {
+    padding: 112px 0;
+}
+
+.accent {
+    color: var(--accent);
+}
+
+
+/* ========================================
+   4. TYPOGRAPHY
+======================================== */
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--text-primary);
+    font-weight: 650;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+h1 {
+    font-size: clamp(2.8rem, 6vw, 4.8rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h3 {
+    font-size: 1.35rem;
+}
+
+p {
+    color: var(--text-secondary);
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   5. LINKS
+======================================== */
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    transition: color var(--transition);
+}
+
+.text-link:hover {
+    color: var(--accent-hover);
+}
+
+
+/* ========================================
+   6. BUTTONS
+======================================== */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 48px;
+    padding: 0 22px;
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-small);
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    transition:
+        background var(--transition),
+        border-color var(--transition),
+        color var(--transition),
+        transform var(--transition);
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.button-primary {
+    background: var(--accent-strong);
+    color: #ffffff;
+}
+
+.button-primary:hover {
+    background: var(--accent);
+}
+
+.button-secondary {
+    background: transparent;
+    border-color: var(--border);
+    color: var(--text-primary);
+}
+
+.button-secondary:hover {
+    background: var(--bg-tertiary);
+    border-color: var(--border-hover);
+}
+
+
+/* ========================================
+   7. FOCUS & ACCESSIBILITY
+======================================== */
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+::selection {
+    background: var(--accent-strong);
+    color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

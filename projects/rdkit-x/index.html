@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="RDKit-X explores an extensible chemical modelling architecture, data-driven element definitions, and extended molecular representations built on RDKit.">
+    <meta name="theme-color" content="#0b0f17">
+
+    <title>RDKit-X | Technical Portfolio</title>
+
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+
+    <script src="/js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="/" class="site-logo" aria-label="Home">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" width="26" height="26">
+                        <path d="M16 32 32 16 48 32 32 48Z" fill="none" stroke="currentColor" stroke-width="5"
+                            stroke-linejoin="round" />
+                        <circle cx="32" cy="32" r="5" fill="currentColor" />
+                    </svg>
+                </span>
+
+                <span>Vikramjit Singh Cheema<span class="accent">.</span></span>
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="main-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" aria-label="Main navigation">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/projects/" class="nav-link active">Projects</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <a href="/projects/" class="back-link">← All projects</a>
+                <h1>RDKit-X</h1>
+                <p>
+                    An exploration of extensible chemical modelling, data-driven element definitions, and molecular
+                    representations built on the RDKit ecosystem.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <span>Status</span>
+                        <strong>In development</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Source Repository (RDKit)</span>
+                        <strong>
+                            <a href="https://github.com/rdkit/rdkit" target="_blank" rel="noopener noreferrer">
+                                View RDKit Source Code ↗
+                            </a>
+                        </strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Programming Language</span>
+                        <strong>C++20</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Repository (RDKit-X)</span>
+                        <strong>
+                            <a href="https://github.com/Kudley/RDKit-X/tree/RDKit-X-Dev" target="_blank"
+                                rel="noopener noreferrer">View RDKit-X Source Code ↗
+                            </a>
+                        </strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Build System</span>
+                        <strong>CMake</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Testing Framework</span>
+                        <strong>Catch2</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Project Overview</h2>
+                <p>
+                    RDKit-X is an extension and architectural exploration built on the RDKit cheminformatics toolkit.
+                    The
+                    project investigates how RDKit's existing chemical modelling infrastructure can be adapted to
+                    support configurable chemical definitions, additional element identities, and extended molecular
+                    representations. The central idea is to separate chemical model definitions from the core molecular
+                    representation. This would allow different chemical configurations to be defined and used without
+                    requiring the underlying application to rely exclusively on a single fixed set of chemical
+                    properties.
+                </p>
+                <p>
+                    The project is being developed as a C++20 codebase based on RDKit, with an emphasis on maintaining
+                    compatibility with conventional cheminformatics workflows while introducing additional capabilities.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Motivation and Design Goals</h2>
+                <p>
+                    Traditional cheminformatics software generally operates around established chemical definitions and
+                    assumptions. RDKit-X explores a more configurable approach, where element properties and related
+                    chemical rules can be defined through separate data models. This is intended to make the system more
+                    adaptable to specialised applications, including simulations and software that require chemical
+                    properties beyond conventional molecular modelling.
+                </p>
+                <ul>
+                    <li>Separate chemical definitions from the underlying molecular representation.</li>
+                    <li>Support externally defined chemical models and element properties.</li>
+                    <li>Allow additional element identities and model-specific behaviour.</li>
+                    <li>Preserve compatibility with conventional RDKit functionality where possible.</li>
+                    <li>Explore an extended molecular representation through E-SMILES.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Chemical Model Architecture</h2>
+                <p>
+                    A central part of RDKit-X is the introduction of a chemical model that defines the properties and
+                    behaviour associated with chemical elements. Rather than treating the periodic table as a fixed
+                    collection of built-in values, the design moves these definitions into a separately managed model.
+                    The intention is for a base chemical model to provide the default element definitions, while
+                    allowing additional models to introduce their own definitions and properties.
+                </p>
+
+                <h3>Element Identity</h3>
+                <p>
+                    The design explores identifying elements through a combination of atomic number and derivative
+                    identity. This allows multiple model-specific forms of an element to be distinguished without
+                    relying solely on conventional atomic numbers. This provides a foundation for representing
+                    additional element definitions while retaining a relationship with the familiar periodic table.
+                </p>
+
+                <h3>Data-Driven Definitions</h3>
+                <p>
+                    Element definitions are being moved towards an external JSON-based data structure. This separates
+                    chemical data from the compiled implementation and provides a structured format for defining element
+                    identities, symbols, names, aliases, and associated properties. The initial default model is
+                    intended to provide the conventional periodic table as its baseline, with additional definitions and
+                    custom properties supported through the broader model architecture.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Extended Molecular Representation</h2>
+                <p>
+                    Another area of investigation is E-SMILES, a proposed extension to conventional SMILES notation. The
+                    goal is to explore how additional chemical information, including model-specific element identities
+                    and properties, could be represented within a molecular string format. This would provide a way to
+                    describe molecular structures that use definitions outside the assumptions of conventional SMILES,
+                    while retaining a familiar representation style.
+                </p>
+
+                <p>
+                    E-SMILES is still part of the design and development work. Its syntax, parsing rules, and
+                    compatibility behaviour are areas being refined rather than completed functionality.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>RDKit Compatibility</h2>
+                <p>
+                    RDKit-X is based on the existing RDKit codebase rather than being developed as an entirely separate
+                    cheminformatics library. An important design consideration is preserving conventional RDKit
+                    behaviour while introducing the new chemical model architecture. The intention is to retain
+                    established workflows wherever possible, while allowing applications that use RDKit-X to opt into
+                    additional model-specific capabilities.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Implementation and Testing</h2>
+                <p>
+                    Development is taking place in C++20, building on RDKit's existing architecture. Current
+                    implementation work is focused on establishing the chemical model infrastructure and adapting the
+                    existing codebase to support the new data-driven approach. CMake is used for build configuration,
+                    and Catch2 is used for testing. Tests are being developed alongside the foundational components to
+                    verify element identity handling and chemical model behaviour.
+                </p>
+
+                <p>
+                    Documentation is also being developed alongside the implementation, covering architectural
+                    decisions,
+                    data structures, and the planned molecular representation extensions.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Current Status</h2>
+                <p>
+                    RDKit-X is actively under development. Foundational chemical model work has begun, while the broader
+                    architecture and data definitions continue to evolve. The project is not yet a complete replacement
+                    for RDKit, and proposed features such as the full E-SMILES implementation and broader model-specific
+                    chemical behaviour should be considered ongoing development goals.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Future Development</h2>
+                <p>
+                    Future work will focus on completing the chemical model infrastructure and integrating it more
+                    thoroughly into RDKit's existing molecular data structures.
+                </p>
+
+                <ul>
+                    <li>Complete the data-driven default chemical model and element definitions.</li>
+                    <li>Expand support for model-specific element identities and custom properties.</li>
+                    <li>Continue replacing fixed chemical data assumptions with the new model architecture.</li>
+                    <li>Refine the E-SMILES syntax, parsing rules, and molecular representation.</li>
+                    <li>Improve compatibility between conventional RDKit workflows and extended chemical models.</li>
+                    <li>Evaluate performance and integration across the existing RDKit codebase.</li>
+                    <li>Expand technical documentation as the architecture develops.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Technologies and Concepts</h2>
+                <div class="project-tags">
+                    <span>C++20</span>
+                    <span>RDKit</span>
+                    <span>CMake</span>
+                    <span>Catch2</span>
+                    <span>JSON</span>
+                    <span>Cheminformatics</span>
+                    <span>SMILES</span>
+                    <span>Data Architecture</span>
+                    <span>Software Design</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <span>Technical Portfolio</span>
+            <span>Built with HTML, CSS &amp; JavaScript.</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>

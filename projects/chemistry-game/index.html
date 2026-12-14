@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="The Chemist is a 3D educational chemistry simulation game developed with Godot 4, exploring interactive laboratory activities and game-based learning.">
+    <meta name="theme-color" content="#101827">
+    <title>The Chemist | Projects</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="/" class="site-logo" aria-label="Home">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" width="26" height="26">
+                        <path d="M16 32 32 16 48 32 32 48Z" fill="none" stroke="currentColor" stroke-width="5"
+                            stroke-linejoin="round" />
+                        <circle cx="32" cy="32" r="5" fill="currentColor" />
+                    </svg>
+                </span>
+                <span>Vikramjit Singh Cheema<span class="accent">.</span></span>
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" aria-label="Main navigation">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/projects/" class="nav-link active">Projects</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <a href="/projects/" class="back-link">← Back to Projects</a>
+                <h1>The Chemist</h1>
+                <p>
+                    A 3D simulation-based educational game exploring how interactive laboratory activities can support
+                    chemistry learning.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <section class="container content-column">
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <span>Status</span>
+                        <strong>Complete</strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Game Demo (Currently Unavailable)</span>
+                        <strong>
+                            <a href="https://kudley-dev.itch.io/the-chemist" target="_blank" rel="noopener noreferrer">
+                                View on itch.io ↗
+                            </a>
+                        </strong>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Project Overview</h2>
+                <p>
+                    The Chemist is a computer simulation-based educational game developed to investigate the use of
+                    interactive virtual laboratory environments as a supplementary approach to chemistry education.
+                    The project combines a 3D laboratory, interactive equipment, simulated chemical experiments and
+                    learning activities in a single application. Players can navigate the laboratory, manipulate
+                    equipment, handle chemical containers and perform structured experimental procedures. The
+                    implemented activities focus on solution dilution and acid-base chemistry, providing opportunities
+                    to apply theoretical concepts through practical interactions.
+                </p>
+                <p>
+                    The project also involved a research evaluation using pre- and post-test assessments, gameplay
+                    telemetry and participant surveys. These data sources were used to examine changes in measured
+                    chemistry knowledge, gameplay behaviour and the participants' perceptions of the learning
+                    experience.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Research Motivation</h2>
+                <p>
+                    Practical laboratory activities are an important part of chemistry education, connecting
+                    theoretical knowledge with experimental procedures and scientific investigation. However, access
+                    to physical laboratory facilities can be constrained by equipment availability, resource costs,
+                    limited laboratory time and safety requirements.
+                </p>
+                <p>
+                    Simulation-based learning offers an alternative environment in which learners can interact with
+                    experimental equipment and practise procedures in a controlled setting. Repeated interactions
+                    can provide opportunities to explore experimental processes without relying entirely on access
+                    to a physical laboratory.
+                </p>
+                <p>
+                    The Chemist was developed to investigate whether an interactive simulation could support
+                    chemistry learning while providing an engaging environment for practising selected laboratory
+                    procedures. The project also examined how participants perceived the usefulness, accessibility
+                    and usability of this approach.
+                </p>
+
+                <h2>Research Questions</h2>
+                <p>
+                    The research was guided by two questions:
+                </p>
+                <ol>
+                    <li>
+                        To what extent does a computer simulation-based educational game support students' conceptual
+                        understanding and learning performance in chemistry?
+                    </li>
+                    <li>
+                        How do students perceive the engagement, ease of use and usefulness of a computer
+                        simulation-based educational game for learning chemistry?
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Research Methodology</h2>
+                <p>
+                    The evaluation adopted a multiphase mixed-methods design, combining qualitative and quantitative
+                    evidence across four stages: narrative-based requirements gathering, game development,
+                    experimental evaluation and a structured user survey. User stories were used to identify learner
+                    expectations, educational objectives and functional requirements. These informed the design and
+                    iterative development of the simulation. The completed game was then evaluated through participant
+                    interaction, assessment performance, gameplay telemetry and survey responses.
+                </p>
+                <p>
+                    This approach allowed the research to examine both measurable changes in assessment performance
+                    and aspects of the user experience that could not be determined through gameplay data alone.
+                </p>
+
+                <h3>Data Collection</h3>
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <span>Assessment</span>
+                        <strong>
+                            Pre-test and post-test assessments measured chemistry knowledge before and after
+                            participants used the simulation.
+                        </strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Gameplay Telemetry</span>
+                        <strong>
+                            Recorded experiment attempts, completion outcomes, task durations, procedural errors and
+                            other gameplay interactions.
+                        </strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Participant Survey</span>
+                        <strong>
+                            Closed-ended and open-ended questions explored perceived usefulness, motivation, engagement
+                            and usability.
+                        </strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>User Stories</span>
+                        <strong>
+                            Described expected interactions, learning goals and gameplay behaviours from the learner's
+                            perspective.
+                        </strong>
+                    </div>
+                </div>
+
+                <h3>Survey Frameworks</h3>
+                <p>
+                    The structured survey incorporated questions informed by the Technology Acceptance Model (TAM),
+                    selected dimensions of the Intrinsic Motivation Inventory (IMI), and additional
+                    usability-related questions.
+                </p>
+                <ul>
+                    <li class="detail-list">
+                        <strong>TAM:</strong> Perceived usefulness, ease of use and behavioural intention.
+                    </li>
+                    <li class="detail-list">
+                        <strong>IMI:</strong> Interest, enjoyment, perceived competence and effort.
+                    </li>
+                    <li class="detail-list">
+                        <strong>Usability-related items:</strong>
+                        Additional perceptions of interface usability, learnability and system complexity.
+                    </li>
+                </ul>
+                <p>
+                    The questionnaire included 17 closed-ended items using a five-point Likert scale and five
+                    open-ended questions. The usability-related questions were adapted for the study and did not
+                    constitute a complete standard System Usability Scale (SUS) questionnaire.
+                </p>
+
+                <h3>Analysis</h3>
+                <p>
+                    Microsoft Excel was used for preliminary data preparation and survey analysis, while RStudio was
+                    used for statistical analysis of assessment results, gameplay telemetry and survey data. Paired
+                    pre-test and post-test comparisons were used to examine changes in assessment performance, with
+                    both parametric and non-parametric tests considered.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>The Simulation Environment</h2>
+                <p>
+                    The game takes place in a 3D laboratory containing interactive equipment and chemical containers.
+                    The environment was designed to support direct interaction with laboratory objects, allowing
+                    learners to manipulate equipment and perform experimental operations rather than relying exclusively
+                    on conventional menu-based interfaces. The interface provides access to four main application areas:
+                    Dashboard, Experiments, References and Experiment Log. These provide navigation to available
+                    activities, supporting information and records of previous experimental attempts.
+                </p>
+
+                <figure class="project-figure">
+                    <img src="/assets/images/chemistry-game/dashboard.png" style="text-align: center;"
+                        alt="The Chemist in-game dashboard showing available experiments" loading="lazy">
+                    <figcaption style="text-align: center;">
+                        <i>
+                            The in-game dashboard provides access to experiments and supporting resources.
+                        </i>
+                    </figcaption>
+                </figure>
+
+                <h3>Laboratory Interaction</h3>
+                <p>
+                    Interaction is centred around manipulating laboratory equipment and chemical containers within the
+                    virtual environment. The implemented systems support object manipulation and liquid transfers
+                    between compatible containers, providing the core interactions required by the available
+                    experiments. Laboratory equipment includes semi-realistic representations of common glassware, such
+                    as beakers and conical flasks. Visual representations of container contents and liquid handling help
+                    connect experimental actions with the underlying chemistry activities.
+                </p>
+
+                <h3>Experiment Management</h3>
+                <p>
+                    Each experiment is defined through a structured set of procedural steps and validation requirements.
+                    The experiment management system tracks progress through several lifecycle states: not started, in
+                    progress, cleanup required and completed. Relevant actions are validated against the requirements of
+                    the selected experiment. The interface can communicate recorded failures, while the Experiment Log
+                    provides access to information about previous attempts. This allows experimental progression and
+                    outcomes to be managed consistently across the implemented activities.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Chemistry Experiments</h2>
+                <p>
+                    The final version of the game implements two categories of chemistry activities: solution
+                    dilution and acid-base experiments. Both use the same underlying laboratory interaction and
+                    experiment management systems, but introduce different chemistry concepts and procedural
+                    requirements.
+                </p>
+
+                <h3>Solution Dilution</h3>
+                <p>
+                    The solution dilution activities allow learners to prepare solutions by transferring liquids
+                    between laboratory containers. The scenario connects quantitative chemistry with practical
+                    solution preparation, requiring learners to interact with equipment and follow the procedural
+                    steps defined by the selected experiment. Dilution involves reducing the concentration of a solution
+                    by adding solvent while maintaining the amount of dissolved solute, assuming no solute is lost. The
+                    relationship between initial and final concentration and volume is represented by the dilution
+                    equation:
+                </p>
+                <p class="container" style="text-align: center;"><b>C₁V₁ = C₂V₂</b></p>
+                <p>
+                    Here, C₁ and V₁ represent the initial concentration and volume, while C₂ and V₂ represent the
+                    final concentration and volume. This relationship provides a quantitative basis for
+                    understanding how solution concentration changes as the total volume increases.
+                </p>
+                <p>
+                    The simulated activities provide a practical context for applying solution chemistry concepts
+                    through liquid transfers and structured experimental procedures. The simulation represents
+                    selected aspects of solution preparation rather than a complete physical or chemical model of
+                    laboratory processes.
+                </p>
+
+                <figure class="project-figure">
+                    <img src="/assets/images/chemistry-game/dilution.png" style="text-align: center;"
+                        alt="Solution dilution activity in The Chemist" loading="lazy">
+                    <figcaption style="text-align: center;">
+                        <i>
+                            Solution dilution activities combine quantitative chemistry with simulated laboratory
+                            procedures.
+                        </i>
+                    </figcaption>
+                </figure>
+
+                <h3>Acid-Base Experiments</h3>
+                <p>
+                    The acid-base activities introduce learners to procedures involving acidic and basic solutions.
+                    Participants interact with chemical containers and laboratory equipment to perform the steps
+                    specified by each experiment, with the experiment definitions determining the applicable
+                    validation requirements. The implemented activities include neutralisation experiments involving
+                    different acid and base solutions. These provide a practical context for exploring acid-base
+                    chemistry and connecting chemical theory with experimental procedures.
+                </p>
+                <p>
+                    For example, the neutralisation reaction between hydrochloric acid and potassium hydroxide can
+                    be represented by the balanced equation:
+                </p>
+                <p class="container" style="text-align: center;"><b>HCl + KOH → KCl + H₂O</b>
+                </p>
+                <p>
+                    The activities use the same laboratory interaction, liquid-handling and experiment management
+                    systems as the dilution scenarios. Their differences are defined by the chemical context and the
+                    procedural requirements of each experiment.
+                </p>
+
+                <figure class="project-figure">
+                    <img src="/assets/images/chemistry-game/acid-base.png" style="text-align: center;"
+                        alt="Acid-base experiment in The Chemist" loading="lazy">
+                    <figcaption style="text-align: center;">
+                        <i>
+                            Acid-base activities provide a different chemistry context for practising simulated
+                            laboratory procedures.
+                        </i>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Learning and Assessment Features</h2>
+                <p>
+                    In addition to the laboratory activities, the game incorporates supporting learning and
+                    assessment features. These provide information and opportunities for learners to engage with
+                    chemistry concepts beyond the experimental procedures themselves.
+                </p>
+
+                <h3>Instructional Content</h3>
+                <p>
+                    Learning resources and experiment information provide supporting explanations and context for
+                    the activities. The References section provides access to relevant information, while experiment
+                    guidance helps learners understand the requirements of the selected activity.
+                </p>
+
+                <figure class="project-figure">
+                    <img src="/assets/images/chemistry-game/instructional-content.png" style="text-align: center;"
+                        alt="Instructional content presented within The Chemist" loading="lazy">
+                    <figcaption style="text-align: center;">
+                        <i>
+                            In-game instructional content supports the laboratory activities.
+                        </i>
+                    </figcaption>
+                </figure>
+
+                <h3>Chemistry Problems</h3>
+                <p>
+                    A Chemistry Problems application provides practice questions and feedback, allowing learners to
+                    engage with chemistry concepts through a separate question-based activity.
+                </p>
+
+                <figure class="project-figure">
+                    <img src="/assets/images/chemistry-game/chemistry-problems.png" style="text-align: center;"
+                        alt="Chemistry Problems practice interface" loading="lazy">
+                    <figcaption style="text-align: center;">
+                        <i>
+                            The Chemistry Problems application provides additional opportunities for chemistry practice.
+                        </i>
+                    </figcaption>
+                </figure>
+
+                <h3>Research Assessments</h3>
+                <p>
+                    Pre-test and post-test assessments were incorporated into the research evaluation to measure
+                    participants' chemistry knowledge before and after using the game. These assessments were used
+                    as research instruments and are not presented as evidence of a permanently available in-game
+                    learning feature.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Technical Implementation</h2>
+                <p>
+                    The game was developed using Godot 4, with GDScript used for gameplay systems and application logic
+                    and Gdshader used for shader development. 3D assets were hand-created using Blender, allowing the
+                    laboratory environment and equipment to be designed specifically for the simulation.
+                </p>
+
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <h3>Godot 4</h3>
+                        <p>
+                            Game engine used to build the interactive 3D environment and application
+                            systems.
+                        </p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>GDScript</h3>
+                        <p>
+                            Gameplay logic, experiment management, interactions & supporting application
+                            functionality.
+                        </p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Blender</h3>
+                        <p>
+                            Creation of the game's 3D laboratory assets and equipment models.
+                        </p>
+                    </div>
+                    <div class="detail-item">
+                        <h3>Talo</h3>
+                        <p>
+                            Gameplay analytics and telemetry integration for recording experimental activity.
+                        </p>
+                    </div>
+                    <div></div>
+                    <div class="detail-item">
+                        <h3>RStudio and Excel</h3>
+                        <p>
+                            Data preparation, statistical analysis and evaluation of research results.
+                        </p>
+                    </div>
+                </div>
+
+                <h3>Third-Party Tools and Resources</h3>
+                <p>
+                    The project incorporated selected Godot plugins and external assets to support development. These
+                    included Bulk Make Local for resource localisation, Yet Another Resource Database for resource
+                    organisation, Godot Secure for asset protection capabilities and the Talo Godot plugin for analytics
+                    and telemetry. Additional visual resources included Kenney Input Prompt assets, icons by Voxy and a
+                    desktop wallpaper by Benjamin Voros. These resources were used in accordance with their respective
+                    licences mentioned within the game.
+                </p>
+
+                <h3>Iterative Development</h3>
+                <p>
+                    Development followed an Agile-inspired iterative prototyping process. User stories established
+                    functional and educational requirements from the learner's perspective, helping guide the
+                    implementation and refinement of the interface, laboratory interactions and experimental
+                    activities. This approach connected the research requirements with the software implementation,
+                    allowing the game to be developed around the intended learning activities and the data required for
+                    evaluation.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Gameplay Telemetry</h2>
+                <p>
+                    The game integrated telemetry to record participant interactions with the simulated experiments.
+                    This provided information about how learners progressed through activities and where difficulties
+                    occurred during the experimental procedures. Recorded measures included experiment attempts,
+                    completion outcomes, task durations, procedural errors, fluid-transfer failures and cleanup
+                    performance. These records allowed the evaluation to examine gameplay behaviour at both the attempt
+                    and participant levels.
+                </p>
+                <p>
+                    Telemetry was analysed using RStudio to summarise experiment outcomes, durations and recorded
+                    failures. It provided complementary evidence about task execution, but was not treated as a
+                    direct measurement of conceptual understanding or real-world laboratory competence.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Evaluation Results</h2>
+                <p>
+                    The evaluation involved 27 participants with varying levels of prior chemistry experience. Of
+                    these, 26 provided complete paired pre-test and post-test assessments. The results were examined
+                    through assessment performance, gameplay telemetry and participant survey responses.
+                </p>
+
+                <h3>Learning Performance</h3>
+                <p>
+                    Assessment scores increased substantially between the pre-test and post-test. The mean score
+                    increased from 4.23 out of 17 to 14.40 out of 17, representing an average improvement of
+                    approximately 59.8 percentage points.
+                </p>
+
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <span>Mean Pre-Test</span>
+                        <strong class="accent">4.23 / 17</strong>
+                        <span style="color: white;">24.9% of available marks</span>
+                    </div>
+                    <div class="detail-item">
+                        <span>Mean Post-Test</span>
+                        <strong class="accent">14.40 / 17</strong>
+                        <span style="color: white;">84.7% of available marks</span>
+                    </div>
+                    <div class="detail-item">
+                        <span>Average Improvement</span>
+                        <strong class="accent">+59.8 percentage points</strong>
+                        <span style="color: white;">Based on the reported mean percentages</span>
+                    </div>
+                    <div class="detail-item">
+                        <span>Complete Assessment Pairs</span>
+                        <strong class="accent">26</strong>
+                        <span style="color: white;">From 27 participants</span>
+                    </div>
+                </div>
+
+                <p>
+                    Both the paired-samples t-test and Wilcoxon signed-rank test identified a statistically
+                    significant difference between pre-test and post-test scores. The Shapiro-Wilk test indicated a
+                    departure from normality in the difference scores, so the non-parametric comparison provided an
+                    additional perspective on the paired results. These findings demonstrate improved assessment
+                    performance following participants' use of the simulation. However, the study did not include a
+                    control group, so the improvement cannot be attributed exclusively to the game.
+                </p>
+
+                <h3>Gameplay Performance</h3>
+                <p>
+                    The gameplay dataset contained 116 recorded experiment attempts, of which 89 were completed and
+                    27 failed. This corresponds to an overall attempt-level completion rate of approximately 76.7%.
+                </p>
+
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <span>Total Attempts</span>
+                        <strong>116</strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Completed Attempts</span>
+                        <strong>89</strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Failed Attempts</span>
+                        <strong>27</strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Attempt Completion Rate</span>
+                        <strong>76.7%</strong>
+                    </div>
+                </div>
+
+                <p>
+                    The six experiments produced different completion outcomes. Acetic Acid Dilution recorded the
+                    highest attempt-level completion rate at 87.5%, while Potassium Hydroxide Neutralisation
+                    recorded the lowest at 66.7%. Telemetry also captured procedure durations, cleanup durations,
+                    procedural errors and fluid-transfer failures. These measures helped identify differences between
+                    activities and recurring difficulties encountered during gameplay.
+                </p>
+                <p>
+                    Attempt-level completion rates describe the outcomes of individual attempts, not the proportion
+                    of participants who eventually completed an experiment. Participants could make multiple
+                    attempts, meaning a single participant could contribute both successful and failed records.
+                </p>
+
+                <h3>Participant Experience</h3>
+                <p>
+                    Survey responses were generally favourable towards several learning-related aspects of the game,
+                    particularly perceived usefulness and learning support. However, some ease-of-use and
+                    usability-related items received less favourable responses, indicating that aspects of the
+                    interface and interaction design required further refinement. Open-ended feedback highlighted the
+                    value of interacting with laboratory equipment, becoming familiar with glassware and symbols, and
+                    understanding the calculations involved in experimental procedures. Participants also identified
+                    difficulties with controls, navigation, equipment access and visual guidance.
+                </p>
+                <p>
+                    These findings suggest that the practical and interactive elements were valued, while some
+                    interface decisions introduced unnecessary complexity into the learning experience.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Discussion</h2>
+                <p>
+                    The assessment results suggest that participants developed a stronger understanding of the
+                    chemistry concepts assessed after using The Chemist. The interactive environment may have
+                    supported this improvement by allowing learners to apply concepts through simulated laboratory
+                    activities rather than relying solely on theoretical explanations.
+                </p>
+                <p>
+                    However, the absence of a control group prevents the study from establishing that the game alone
+                    caused the improvement. Assessment familiarity, independent learning and other factors may also
+                    have contributed. The results therefore indicate improved measured performance following use of
+                    the simulation, rather than definitive evidence of its effectiveness compared with traditional
+                    teaching methods. Gameplay telemetry provided additional insight into participants' ability to
+                    progress through the simulated procedures. Recorded completion outcomes and recurring procedural
+                    errors demonstrate that some activities remained challenging. Importantly, successful completion
+                    within a simulation does not establish equivalent competence in a physical laboratory.
+                </p>
+                <p>
+                    Survey responses highlighted the value of interactive laboratory activities while also
+                    identifying usability problems that could divert attention away from chemistry tasks. The
+                    findings reinforce the importance of considering both learning outcomes and the usability of
+                    educational simulations.
+                </p>
+                <p>
+                    Taken together, the results suggest that The Chemist has potential as a supplementary chemistry
+                    learning resource. Further refinement and evaluation are needed to better understand its
+                    contribution to learning and its relationship with physical laboratory education.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Limitations</h2>
+                <p>
+                    Several limitations affect how the findings should be interpreted. The relatively small
+                    convenience sample limits the generalisability of the results, while differences in
+                    participants' prior chemistry knowledge may have influenced their assessment performance and
+                    interactions with the experiments.
+                </p>
+                <p>
+                    The pre-test and post-test design did not include a control group. Consequently, the observed
+                    improvement cannot be attributed exclusively to the game or compared directly with traditional
+                    instructional approaches.
+                </p>
+                <p>
+                    Gameplay telemetry describes behaviour within the simulation, but does not directly measure
+                    conceptual understanding or practical competence in a physical laboratory. The virtual
+                    environment cannot fully reproduce the physical demands, equipment handling and experimental
+                    conditions of an actual laboratory.
+                </p>
+                <p>
+                    The survey used adapted questions informed by established frameworks rather than complete
+                    standardised instruments. Optional written responses were also limited, restricting the depth of
+                    qualitative analysis.
+                </p>
+                <p>
+                    Finally, the evaluation was restricted to the implemented experiments and features available
+                    within the project's development timeframe. The findings should therefore not automatically be
+                    generalised to other subjects, simulation designs or educational settings.
+                </p>
+            </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Future Work</h2>
+                <p>
+                    Further development could focus on improving the controls, navigation, equipment interactions
+                    and visual guidance identified as usability concerns during the evaluation. More accessible
+                    experiment instructions and clearer visual feedback could help reduce unnecessary interaction
+                    complexity. Future research could investigate how instructional guidance, feedback, interactivity
+                    and task complexity influence learning. Larger participant samples, comparison groups and more
+                    consistent assessment instruments would also provide stronger evidence when evaluating educational
+                    outcomes.
+                </p>
+                <p>
+                    Another important direction is investigating whether experience gained in virtual laboratories
+                    transfers to physical laboratory settings. Longitudinal studies could examine knowledge retention
+                    and whether learning improvements are maintained beyond the immediate completion of a simulation.
+                    Ultimately, simulation-based educational games are best investigated as potential complements to
+                    existing teaching practices, providing additional opportunities for preparation, practice and
+                    reinforcement rather than replacing physical laboratory education.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Conclusion</h2>
+                <p>
+                    The Chemist explored the use of a 3D simulation-based educational game to support chemistry learning
+                    through interactive laboratory activities. The project combined game development with a
+                    mixed-methods evaluation involving assessment performance, gameplay telemetry and participant
+                    feedback. Participants achieved substantially higher post-test scores than pre-test scores, while
+                    telemetry showed that most recorded experiment attempts were completed successfully. Survey
+                    responses indicated that participants valued the practical and interactive learning experience,
+                    although usability issues remained.
+                </p>
+                <p>
+                    The project demonstrates the potential of interactive laboratory simulations as supplementary
+                    learning resources. It also highlights the importance of evaluating not only learning outcomes,
+                    but also usability, procedural performance and the limitations of virtual practical activities.
+
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Gallery</h2>
+                <p>
+                    The following images can be used to showcase the implemented laboratory environment,
+                    experimental activities and learning features.
+                </p>
+
+                <div class="detail-grid">
+                    <figure class="project-figure">
+                        <img src="/assets/images/chemistry-game/dashboard.png" alt="The Chemist dashboard"
+                            loading="lazy">
+                        <figcaption>In-game dashboard</figcaption>
+                    </figure>
+                    <figure class="project-figure">
+                        <img src="/assets/images/chemistry-game/dilution.png" alt="Solution dilution experiment"
+                            loading="lazy">
+                        <figcaption>Solution dilution</figcaption>
+                    </figure>
+                    <figure class="project-figure">
+                        <img src="/assets/images/chemistry-game/acid-base.png" alt="Acid-base experiment"
+                            loading="lazy">
+                        <figcaption>Acid-base experiment</figcaption>
+                    </figure>
+                    <figure class="project-figure">
+                        <img src="/assets/images/chemistry-game/instructional-content.png"
+                            alt="In-game instructional content" loading="lazy">
+                        <figcaption>Instructional content</figcaption>
+                    </figure>
+                    <figure class="project-figure">
+                        <img src="/assets/images/chemistry-game/chemistry-problems.png"
+                            alt="Chemistry Problems application" loading="lazy">
+                        <figcaption>Chemistry practice questions</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Technologies and Concepts</h2>
+                <div class="project-tags">
+                    <span>Godot Engine</span>
+                    <span>GDScript</span>
+                    <span>Gdshader</span>
+                    <span>Blender</span>
+                    <span>Game Development</span>
+                    <span>Game-Based Learning</span>
+                    <span>Educational Software</span>
+                    <span>Experimental Design</span>
+                    <span>User Evaluation</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <span>Technical Portfolio</span>
+            <span>Built with HTML, CSS &amp; JavaScript.</span>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+
+</html>

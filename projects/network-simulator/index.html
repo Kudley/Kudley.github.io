@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A C++20 network simulator exploring virtual network devices, connections, packet transmission, and simulation timing.">
+    <meta name="theme-color" content="#0b0f17">
+
+    <title>Network Simulator | Technical Portfolio</title>
+
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+
+    <script src="/js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="/" class="site-logo" aria-label="Home">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" width="26" height="26">
+                        <path d="M16 32 32 16 48 32 32 48Z" fill="none" stroke="currentColor" stroke-width="5"
+                            stroke-linejoin="round" />
+                        <circle cx="32" cy="32" r="5" fill="currentColor" />
+                    </svg>
+                </span>
+                <span>Vikramjit Singh Cheema<span class="accent">.</span></span>
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="main-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" aria-label="Main navigation">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/projects/" class="nav-link active">Projects</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <a href="/projects/" class="back-link">← All projects</a>
+                <h1>Network Simulator</h1>
+                <p>A C++20 network simulation project focused on modelling virtual devices, connections, and packet
+                    transmission within a coordinated simulation environment.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container content-column">
+
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <span>Status</span>
+                        <strong>In development</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Language</span>
+                        <strong>C++20</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Build System</span>
+                        <strong>CMake</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Testing Framework</span>
+                        <strong>Catch2</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Repository</span>
+                        <strong>
+                            <a href="https://github.com/Kudley/RDKit-X/tree/RDKit-X-Dev" target="_blank"
+                                rel="noopener noreferrer">View Source Code ↗
+                            </a>
+                        </strong>
+                    </div>
+                </div>
+
+                <h2>Project Overview</h2>
+                <p>This project explores the simulation of interconnected computer networks through a software-based
+                    environment. It aims to represent network devices and their connections as virtual components,
+                    allowing network behaviour to be modelled without requiring physical networking equipment. The
+                    project is being developed in C++20, with an emphasis on understanding the underlying mechanisms
+                    involved in network communication. Rather than relying on an existing simulation framework, the core
+                    simulation infrastructure is being implemented directly.</p>
+
+                <h2>Project Goals</h2>
+                <p>The primary goal is to build a flexible foundation for creating and simulating networks from
+                    configurable devices and connections. This also provides an opportunity to explore networking
+                    concepts through implementation, including how devices communicate and how packet transmission is
+                    affected by network characteristics.</p>
+                <ul>
+                    <li>Represent network devices and their connections as software components.</li>
+                    <li>Model packet transmission and the timing of network communication.</li>
+                    <li>Provide a foundation for implementing networking protocols.</li>
+                    <li>Explore network behaviour through configurable simulated environments.</li>
+                </ul>
+
+                <h2>Simulation Architecture</h2>
+                <p>The simulation is built around interconnected devices and links, with a shared simulation clock
+                    coordinating activity across the network. This provides a common reference for scheduling packet
+                    transmission and other time-dependent operations. Devices maintain packet queues, while connections
+                    represent the links through which packets are transmitted. The simulation accounts for link speed
+                    and transmission delay when determining when packets can progress through the network.</p>
+
+                <h3>Simulation Clock</h3>
+                <p>A global clock provides a consistent time reference for the simulation. This coordinates events
+                    across multiple devices without requiring each component to maintain an independent timeline.</p>
+
+                <h3>Devices and Connections</h3>
+                <p>Network devices and the links between them form the basic structure of a simulated network. The
+                    architecture is intended to support different device types, including switches, routers, and
+                    endpoint devices, alongside configurable connection characteristics such as link speed and delay.
+                </p>
+
+                <h3>Packet Queues</h3>
+                <p>Packets are queued by devices for transmission through connected links. Queue processing takes
+                    simulation timing into account, allowing link characteristics to influence when packets can be
+                    transmitted and processed.</p>
+
+                <h2>Implementation and Testing</h2>
+                <p>The simulator is implemented in C++20 and currently relies on the C++ Standard Library rather than
+                    external C++ dependencies for its core functionality. This keeps the underlying simulation
+                    implementation self-contained while allowing the project to develop its own abstractions for
+                    devices, connections, and packet handling. CMake is used to configure the build system, while Catch2
+                    provides the testing framework. Tests help verify component behaviour as the simulation architecture
+                    develops. Development is focused on establishing the core simulation model before expanding into
+                    higher-level networking functionality.</p>
+
+                <h2>Networking Functionality</h2>
+                <p>The current work establishes the infrastructure needed to represent network devices, connections, and
+                    packet transmission. Higher-level networking protocols are planned as the simulation develops. Most
+                    modern day protocols are planned to be included with the exception of proprietary protocols such as
+                    Cisco Discovery Protocol (CDP). These will build upon the existing device and packet-handling
+                    architecture rather than being treated as already implemented features.</p>
+
+                <h2>Future Development</h2>
+                <p>Future work will focus on expanding the simulator's networking capabilities and improving the range
+                    of network configurations it can represent.</p>
+                <ul>
+                    <li>Implement IPv4 functionality.</li>
+                    <li>Introduce routing protocols and routing behaviour.</li>
+                    <li>Expand the range of supported network devices and configurations.</li>
+                    <li>Develop more complete network simulation and packet-handling capabilities.</li>
+                    <li>Evaluate the possibility of exposing the simulation functionality as a reusable library.</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section class="content-section">
+            <div class="container content-column">
+                <h2>Technologies and Concepts</h2>
+                <div class="project-tags">
+                    <span>C++20</span>
+                    <span>CMake</span>
+                    <span>Catch2</span>
+                    <span>Computer Networking</span>
+                    <span>Network Simulation</span>
+                    <span>Packet Processing</span>
+                    <span>Discrete-Event Simulation</span>
+                    <span>Systems Programming</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <span>Technical Portfolio</span>
+            <span>Built with HTML, CSS &amp; JavaScript.</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
